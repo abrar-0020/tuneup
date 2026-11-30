@@ -49,8 +49,8 @@ import moe.rukamori.archivetune.desktop.data.LibraryStore
 import moe.rukamori.archivetune.desktop.data.Track
 import moe.rukamori.archivetune.desktop.data.toTrack
 import moe.rukamori.archivetune.desktop.player.PlayerController
-import moe.rukamori.archivetune.innertube.SearchFilter
 import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube.SearchFilter
 import moe.rukamori.archivetune.innertube.models.SongItem
 
 @Composable
